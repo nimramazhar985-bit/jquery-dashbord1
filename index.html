@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Home Dashboard</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <style>
+        body {
+            text-align: center;
+            padding-top: 100px;
+            transition: 0.3s;
+        }
+
+        .dark-mode {
+            background-color: black;
+            color: white;
+        }
+
+        img {
+            width: 200px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Smart Home Dashboard</h1>
+
+    <button id="toggleBtn" class="btn btn-dark m-2">
+        Toggle Power
+    </button>
+
+    <button id="hideBtn" class="btn btn-danger m-2">
+        Hide Controls
+    </button>
+
+    <br>
+
+    <img id="fan" src="https://cdn-icons-png.flaticon.com/512/2972/2972859.png" alt="Fan">
+
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <!-- JS -->
+    <script>
+        $(document).ready(function(){
+
+            // Toggle Power
+            $("#toggleBtn").click(function(){
+                $("body").toggleClass("dark-mode");
+            });
+
+            // Hide Controls (Fan fade)
+            $("#hideBtn").click(function(){
+                $("#fan").fadeToggle();
+            });
+
+        });
+    </script>
+
+</body>
+</html>
